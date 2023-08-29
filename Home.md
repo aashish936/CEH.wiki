@@ -1,10 +1,8 @@
-
+# Understanding the Security, Functionality, and Usability Triangle
 
 
 <img width="517" alt="image" src="https://github.com/aashish936/CEH/assets/86511240/3375ef94-4c04-4adc-9a85-cf2ce2b7644a">
 
-
-# Welcome to the CEH wiki!
 
 ## In terms of functionality:-
 * I have security, 
